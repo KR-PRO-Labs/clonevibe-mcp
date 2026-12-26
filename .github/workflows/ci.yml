@@ -13,8 +13,8 @@ concurrency:
 
 jobs:
   build-and-test:
-    name: Build, Typecheck & Parity Suite (pve3-debian-runner)
-    runs-on: [self-hosted, Linux, X64, debian, pve3]
+    name: Build, Typecheck & Parity Suite
+    runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
